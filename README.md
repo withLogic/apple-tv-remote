@@ -74,4 +74,6 @@ Tests and the host CLI are developer tools, not packaged in the VPK. See [CONTRI
 
 This project builds on [AppleTV-Remote](https://github.com/msthind04/AppleTV-Remote) and [pyatv](https://github.com/postlund/pyatv), using VitaSDK and libvita2d. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and `licenses/` for attribution and upstream terms. The license for newly authored project code is pending maintainer approval.
 
+Thanks to Maxx for the Live Area assets.
+
 Independent homebrew; not affiliated with or endorsed by Apple or Sony Interactive Entertainment.
